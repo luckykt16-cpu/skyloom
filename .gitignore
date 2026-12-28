@@ -30,3 +30,6 @@ out/
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Cloud pricing cache
+.price-cache/
