@@ -1,5 +1,9 @@
-# Changelog
-## 1.0.0
-- Manual baseline/proposed architecture editor and deterministic cost simulation.
-- Budget checks, annual difference, SQLite history API and validation tests.
-- Local setup documentation. Live pricing, authentication and Terraform import deferred.
+## 1.0.1
+- Added AWS public pricing catalog integration.
+- Added regional EC2 on-demand pricing.
+- Added EBS storage cost estimation.
+- Added outbound data transfer estimation.
+- Implemented local pricing cache.
+- Integrated pricing workspace with simulation.
+- Added pricing engine unit tests.
+- Live AWS and frontend runtime validation pending.
