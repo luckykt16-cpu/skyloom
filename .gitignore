@@ -33,3 +33,7 @@ Thumbs.db
 
 # Cloud pricing cache
 .price-cache/
+
+# Next.js generated files
+frontend/next-env.d.ts
+*.tsbuildinfo
